@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin The Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎡 Spin The Wheel 🎡</h1>
+        
+        <!-- Popup Notification -->
+        <div id="popup" class="popup hidden">
+            <div class="popup-content">
+                <h3 id="popup-title">Option Selected!</h3>
+                <p id="popup-message"></p>
+                <button id="popup-close" class="popup-btn">OK</button>
+            </div>
+        </div>
+        
+        <div class="wheel-container">
+            <canvas id="wheel" width="400" height="400"></canvas>
+            <div class="wheel-center">
+                <button id="spin-btn">SPIN!</button>
+            </div>
+            <div class="pointer"></div>
+        </div>
+
+        <div class="result" id="result">
+            <span id="result-text">Spin to see result!</span>
+        </div>
+
+        <div class="game-info">
+            <div class="info-box">
+                <h3>Remaining Options</h3>
+                <div class="options-count" id="remaining-count">0</div>
+                <div class="options-list-small" id="remaining-options"></div>
+            </div>
+            
+            <div class="info-box">
+                <h3>Eliminated Options</h3>
+                <div class="options-count" id="eliminated-count">0</div>
+                <div class="options-list-small eliminated" id="eliminated-options"></div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="input-section">
+                <h3>Custom Options</h3>
+                <div class="input-group">
+                    <input type="text" id="custom-input" placeholder="Enter custom option">
+                    <button id="add-btn">Add</button>
+                </div>
+                <div class="options-list" id="options-list"></div>
+                <div class="action-buttons">
+                    <button id="clear-btn" class="btn-secondary">Clear All</button>
+                    <button id="reset-game" class="btn-secondary">Reset Game</button>
+                </div>
+            </div>
+
+            <div class="preset-section">
+                <h3>Quick Presets</h3>
+                <div class="preset-buttons">
+                    <button class="preset-btn" data-preset="days-week">Days of Week</button>
+                    <button class="preset-btn" data-preset="months">Months</button>
+                    <button class="preset-btn" data-preset="numbers">Numbers 1-10</button>
+                    <button class="preset-btn" data-preset="yes-no">Yes/No/Maybe</button>
+                    <button class="preset-btn" data-preset="colors">Colors</button>
+                    <button class="preset-btn" data-preset="year-days">All Days of Year</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
